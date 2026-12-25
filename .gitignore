@@ -14,7 +14,7 @@ __pycache__/
 dist/
 build/
 
-# Runtime artifacts, raw data, large media (never version these)
+# Runtime artifacts, raw data, large media (not versioned, except the submission demo video)
 .sciflow/runtime/
 datasets/raw/
 datasets/derived/
@@ -22,6 +22,8 @@ datasets/derived/
 *.parquet
 *.mp4
 *.mov
+# Submission demo video is tracked (and referenced from README)
+!docs/demo/project2_demo.mp4
 
 # Generated outputs that are rewritten by reproduce.py (the committed versions are evidence snapshots;
 # re-running reproduce.py updates the working tree copies)
