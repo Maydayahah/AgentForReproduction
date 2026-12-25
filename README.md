@@ -81,7 +81,7 @@ In a clean copy (no pre-existing `.venv`, runtime dir, or datasets), the followi
 - `artifacts/evidence/rev005_repro_viz_v4_interaction.json/.png` — WebKit interaction evidence for the Agent visualization
 - `projects/reproduction/output/report.docx`, `projects/reproduction/output/figures/fig1_team_size_disruption_citations.png`, `fig2_window_sensitivity.png` — deterministic baseline report + figures
 - `artifacts/evidence/p08_reproduction_manifest.json`, `artifacts/evidence/p01_sciscinet_manifest.json` — baseline run manifest and data-fetch manifest
-- `docs/design/project2_reproduction.{svg,png,pdf}` — Design Test Option A figure
+- `docs/design/project2_reproduction.{svg,png,pdf}` — Design Test Option A figure (180 × 150 mm; standalone legend in `docs/design/FIGURE_LEGENDS.md`)
 - `docs/demo/frames/project2_*.png` — 6 stills extracted from the final local demo video (the MP4 itself is local/gitignored in the monorepo `docs/demo/project2_demo.mp4`, 3:00.4, 1280×720 @ 10 fps, synthetic English TTS narration + captions; not uploaded)
 
 ## Scope and limitations (not hidden)
