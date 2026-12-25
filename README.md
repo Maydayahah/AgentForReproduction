@@ -20,7 +20,7 @@ datasets/                     SciSciNet v1 fetch script + scope metadata (raw/de
 scripts/                      rev005 Agent reproduction + consistency checker + WebKit probes
 tests/                        unit tests (shared core) + real-data + evidence integrity tests
 artifacts/evidence/           sanitized evidence bundle (P01 manifest, P08 manifest, REV-005 runs, audit)
-docs/                         reports, provenance, architecture figure, security audit, demo stills
+docs/                         reports, provenance, architecture figure, security audit, demo video + stills
 ```
 
 Project 1 (conversational web UI, OpenAlex ECNU data, three visualization classes) is **not** part of this repo; see the upstream monorepo.
@@ -82,7 +82,7 @@ In a clean copy (no pre-existing `.venv`, runtime dir, or datasets), the followi
 - `projects/reproduction/output/report.docx`, `projects/reproduction/output/figures/fig1_team_size_disruption_citations.png`, `fig2_window_sensitivity.png` — deterministic baseline report + figures
 - `artifacts/evidence/p08_reproduction_manifest.json`, `artifacts/evidence/p01_sciscinet_manifest.json` — baseline run manifest and data-fetch manifest
 - `docs/design/project2_reproduction.{svg,png,pdf}` — Design Test Option A figure (180 × 150 mm; standalone legend in `docs/design/FIGURE_LEGENDS.md`)
-- `docs/demo/frames/project2_*.png` — 6 stills extracted from the final local demo video (the MP4 itself is local/gitignored in the monorepo `docs/demo/project2_demo.mp4`, 3:00.4, 1280×720 @ 10 fps, synthetic English TTS narration + captions; not uploaded)
+- `docs/demo/project2_demo.mp4` — Project 2 demo video (3:00.4, 18,255,728 B, 1280×720 @ 10 fps, H.264 + AAC, synthetic English TTS narration + burned-in captions; <https://github.com/Maydayahah/AgentForReproduction/blob/main/docs/demo/project2_demo.mp4>); 6 stills in `docs/demo/frames/project2_*.png`
 
 ## Scope and limitations (not hidden)
 
@@ -91,4 +91,4 @@ In a clean copy (no pre-existing `.venv`, runtime dir, or datasets), the followi
 - `BLOCKER-SANDBOX`: no verified isolated runtime; arbitrary generated code execution (`code.execute_untrusted`) is fail-closed `SANDBOX_UNAVAILABLE`. Read-only SQL guard + DuckDB connection lockdown and sandboxed visualization iframe are defense-in-depth, not a formal sandbox.
 - `scripts/rev005_report_consistency.py` re-reads the original run's runtime artifact store (`.sciflow/runtime/artifacts/7a184de3…`, gitignored and not shipped); the tracked consistency JSON is the recorded verification output. Re-running `reproduce.py` rewrites the baseline report/manifest with a new run ID and timestamp (identical statistics).
 - **Standalone packaging of the shared core:** `core/` is a vendored copy pinned to AgentForScience commit `05eea80b2a9dca92bb7e05a0790c6c558eb13a7` (2026-12-25); development history and Project 1 materials live in the upstream monorepo. Some inherited docs (`docs/DATA_PROVENANCE.md`, `docs/REV006_CODE_SECURITY_AUDIT.md`, `docs/DECISIONS.md`) mention Project 1/OpenAlex artifacts that are not included in this repository; Project 2 evidence is self-contained.
-- Demo video is local only and not uploaded; stills are in `docs/demo/frames/`. Human review gates remain `HUMAN_REVIEW_PENDING`.
+- Demo video is committed at `docs/demo/project2_demo.mp4` (<https://github.com/Maydayahah/AgentForReproduction/blob/main/docs/demo/project2_demo.mp4>); stills are in `docs/demo/frames/`. Human review gates remain `HUMAN_REVIEW_PENDING`.

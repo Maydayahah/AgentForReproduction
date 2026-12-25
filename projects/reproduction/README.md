@@ -1,6 +1,6 @@
 # Project 2 — SciFlow Scientific Reproduction (Nature 2019)
 
-**Standalone repository:** <https://github.com/Maydayahah/AgentForReproduction> · **Upstream monorepo:** <https://github.com/Maydayahah/AgentForScience> (shared `core/` vendored here from monorepo commit `05eea80`). Demo video is local only (monorepo `docs/demo/project2_demo.mp4`, gitignored, not uploaded); 6 stills from the final video are in `docs/demo/frames/`.
+**Standalone repository:** <https://github.com/Maydayahah/AgentForReproduction> · **Upstream monorepo:** <https://github.com/Maydayahah/AgentForScience> (shared `core/` vendored here from monorepo commit `05eea80`). Demo video: `docs/demo/project2_demo.mp4` (<https://github.com/Maydayahah/AgentForReproduction/blob/main/docs/demo/project2_demo.mp4>; 3:00.4, synthetic TTS narration + burned-in captions); 6 stills from the final video are in `docs/demo/frames/`.
 
 Agent-driven partial independent replication of a documented subset of Wu, Wang & Evans (2019), *"Large teams develop and small teams disrupt science and technology"* (Nature 566, 378–382; https://www.nature.com/articles/s41586-019-0941-9), using the **same shared core** as Project 1 (`core/agent`, `core/harness`, `core/tools`, `core/observability`).
 
